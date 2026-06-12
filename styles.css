@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    text-align: center;
+    color:crimson;
+    font-size: 1.6em;
+    font-family: Georgia, serif;
+    line-height:  1.5em;
+
+}
+
+#main{
+    margin:28px 8px;
+    padding: 15px;
+    background-color: black;
+    border-radius:5px;
+    border: 5px solid crimson;
+
+}
+
+#title{
+    font-size: 4rem;
+    margin-bottom:0%;
+    letter-spacing: 2px;
+
+}
+
+#img-div{
+    background-color:black;
+    padding: 10px;
+    margin: 0;
+
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+
+}
+
+#img-caption{
+    margin:15px 0 5px 0;
+}
+
+#headline{
+    margin:50px 0;
+}
+
+ul{
+    max-width: 550px;
+    text-align:left;
+    line-height:1.5;
+    margin:0 auto 50px auto;
+}
+
+li{
+    margin:16px 0;
+}
